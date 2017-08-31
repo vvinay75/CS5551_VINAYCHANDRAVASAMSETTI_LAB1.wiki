@@ -1,7 +1,8 @@
 Welcome to the CS5551_VINAYCHANDRAVASAMSETTI_LAB1 wiki!
 
 A class diagram in the Unified Modeling Language (UML) is a type of static structure diagram that describes the structure of a system by showing the system's classes, attributes, operations , and the relationships among objects.
-Hospital management system with its 9 classes and relations are given along with the screenshots uploaded of hospital management system.
+Hospital management system with its 9 classes with their respective attributes and relations between them are shown in the uml diagram.
+
 
 Using creately uploaded the uml class diagram of Hospital management system into the wiki page.
 
